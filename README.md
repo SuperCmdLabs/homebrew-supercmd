@@ -28,6 +28,16 @@ brew update
 brew upgrade --cask supercmd
 ```
 
+## Beta
+
+To get new versions early, before they are released to everyone, install the beta cask (`Casks/supercmd@beta.rb`) instead. Beta versions can be less stable.
+
+```bash
+brew install --cask supercmd@beta
+```
+
+It installs the same `SuperCmd.app`, so it replaces the regular cask: uninstall `supercmd` first (`brew uninstall --cask supercmd`; your settings are kept). A beta install stays on the beta update channel, and you can change the channel in SuperCmd under Settings → About → Update Channel.
+
 ## Uninstalling
 
 To remove the app:
