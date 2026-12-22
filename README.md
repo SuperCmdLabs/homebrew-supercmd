@@ -14,10 +14,10 @@ brew install --cask supercmd
 
 ## Requirements
 
-- macOS Big Sur (11) or newer
-- Apple Silicon (`arm64`) or Intel (`x86_64`)
+- macOS Sequoia (15) or newer
+- Apple Silicon (`arm64`)
 
-The cask automatically picks the correct build for your architecture.
+SuperCmd 2 does not run on Intel Macs or on macOS 14 and earlier. Homebrew leaves SuperCmd 1.0.26 in place on those Macs.
 
 ## Updating
 
@@ -44,12 +44,12 @@ brew uninstall --cask --zap supercmd
 
 ## What this tap contains
 
-- `Casks/supercmd.rb` — the cask formula that downloads SuperCmd from the official [GitHub releases](https://github.com/SuperCmdLabs/SuperCmd/releases) and installs `SuperCmd.app` into `/Applications`.
+- `Casks/supercmd.rb` — the cask formula that downloads SuperCmd from the official [GitHub releases](https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases) and installs `SuperCmd.app` into `/Applications`.
 
 ## Links
 
 - Website: https://supercmd.sh/
-- Releases: https://github.com/SuperCmdLabs/SuperCmd/releases
+- Releases: https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases
 - Issues with the app itself: https://github.com/SuperCmdLabs/SuperCmd/issues
 - Issues with this tap (cask packaging): open an issue in this repository
 
